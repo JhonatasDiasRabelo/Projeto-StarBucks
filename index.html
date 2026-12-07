@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-    <title>StarBucks</title>
+    <title>Cafeteria Concept | Projeto Front-end</title>
 </head>
 
 <body>
@@ -17,47 +17,46 @@
     <!-- HEADER -->
     <header id="header">
         <nav class="navbar">
-            <img src="./img/logo-starbucks.png" alt="logo-starbucks" class="logo">
+            <img src="./img/logo-starbucks.png" alt="Logo da cafeteria" class="logo">
 
-            <button class="btn btn-mobile">
-                <i class="fa solid fa-bars"></i>
+            <button class="btn btn-mobile" aria-label="Abrir menu">
+                <i class="fa-solid fa-bars"></i>
             </button>
 
             <ul id="nav-links">
                 <li>
-                    <a href=" #home ">Home</a>
+                    <a href="#home">Home</a>
                 </li>
                 <li>
-                    <a href="#trending ">Em alta</a>
+                    <a href="#trending">Em alta</a>
                 </li>
                 <li>
-                    <a href="#about ">Sobre nós</a>
+                    <a href="#about">Sobre nós</a>
                 </li>
                 <li>
-                    <a href="#products ">Novidades</a>
+                    <a href="#products">Novidades</a>
                 </li>
             </ul>
 
-            <a href="# " class="btn btn-default ">Contatar</a>
+            <a href="#footer" class="btn btn-default">Contatar</a>
         </nav>
     </header>
 
     <!-- MAIN -->
-
     <main id="container">
         <!-- HOME -->
         <section id="home">
-            <img src="img/detail.png" alt="StarBucks drink" class="home-image">
+            <img src="img/detail.png" alt="Bebida gelada especial da casa" class="home-image">
             <h1 class="home-title">Mais que café, uma
                 <span>experiência.</span>
             </h1>
             <p class="home-description">
-                Descubra café icônicos, sabores únicos e a energia perfeita para cada parte do seu dia.
+                Descubra cafés icônicos, sabores únicos e a energia perfeita para cada parte do seu dia.
             </p>
 
             <div class="home-actions">
-                <a href="#" class="btn btn-default">Conhecer</a>
-                <a href="#" class="btn btn-outlined">Contatar</a>
+                <a href="#trending" class="btn btn-default">Conhecer</a>
+                <a href="#footer" class="btn btn-outlined">Contatar</a>
             </div>
         </section>
 
@@ -69,9 +68,9 @@
 
             <div class="trending-cards">
                 <div class="trending-card">
-                    <img src="img/trending/card1.png" alt="Starbucks drink">
+                    <img src="img/trending/card1.png" alt="Cappuccino Avelã">
                     <div class="trending-rate">
-                        <p>5 <i class="fa solid fa-star"></i></p>
+                        <p>5 <i class="fa-solid fa-star"></i></p>
                     </div>
 
                     <p class="trending-card-description">Cappuccino
@@ -79,9 +78,9 @@
                     </p>
                 </div>
                 <div class="trending-card">
-                    <img src="img/trending/card2.png" alt="Starbucks drink">
+                    <img src="img/trending/card2.png" alt="Cappuccino Pistache">
                     <div class="trending-rate">
-                        <p>5 <i class="fa solid fa-star"></i></p>
+                        <p>5 <i class="fa-solid fa-star"></i></p>
                     </div>
 
                     <p class="trending-card-description">Cappuccino
@@ -89,9 +88,9 @@
                     </p>
                 </div>
                 <div class="trending-card">
-                    <img src="img/trending/card3.png" alt="Starbucks drink">
+                    <img src="img/trending/card3.png" alt="Cappuccino Morango">
                     <div class="trending-rate">
-                        <p>5 <i class="fa solid fa-star"></i></p>
+                        <p>5 <i class="fa-solid fa-star"></i></p>
                     </div>
 
                     <p class="trending-card-description">Cappuccino
@@ -106,14 +105,14 @@
             <h2 class="title">Sobre nós</h2>
 
             <div class="about-content">
-                <img src="img/about/about-us.png" alt="imagem sobre nos" class="about-image">
+                <img src="img/about/about-us.png" alt="Preparo artesanal de café" class="about-image">
 
                 <div class="about-info">
                     <h3>Nossa
                         <span>História</span>
                     </h3>
 
-                    <p>Desde o inicio, nossa paixão pelo café nos inspira a oferecer experiências únicas em cada xícara. Com
+                    <p>Desde o início, nossa paixão pelo café nos inspira a oferecer experiências únicas em cada xícara. Com
                         <span>grãos selecionados</span> e preparo artesanal, buscamos unir qualidade, sabor e acolhimento em um só lugar. Aqui, cada detalhe é pensado para transformar o seu momento de café em algo especial.
                     </p>
                 </div>
@@ -122,7 +121,7 @@
                         <span>Propósito</span>
                     </h3>
 
-                    <p>Inspirar momentos de conexão e bem-estar por meio do café. Acreditamos que cada xícara pode aproximar pessoas, despertar idéias e transformar rotinas.
+                    <p>Inspirar momentos de conexão e bem-estar por meio do café. Acreditamos que cada xícara pode aproximar pessoas, despertar ideias e transformar rotinas.
                         <span>Nosso compromisso</span> é oferecer qualidade, sustentabilidade e experiências que tornem o seu dia mais leve e especial.
                     </p>
                 </div>
@@ -134,33 +133,33 @@
             <h2 class="title">Novidades</h2>
             <div class="products-cards">
                 <div class="product-card">
-                    <img src="img/products/1.png" alt="">
+                    <img src="img/products/1.png" alt="Mocha Chocolate">
                     <div class="product-content">
-                        <h3>Moccha
+                        <h3>Mocha
                             <span>Chocolate</span>
                         </h3>
                     </div>
                 </div>
                 <div class="product-card">
-                    <img src="img/products/2.png" alt="">
+                    <img src="img/products/2.png" alt="Mocha Morango">
                     <div class="product-content">
-                        <h3>Moccha
+                        <h3>Mocha
                             <span>Morango</span>
                         </h3>
                     </div>
                 </div>
                 <div class="product-card">
-                    <img src="img/products/3.png" alt="">
+                    <img src="img/products/3.png" alt="Mocha Café">
                     <div class="product-content">
-                        <h3>Moccha
+                        <h3>Mocha
                             <span>Café</span>
                         </h3>
                     </div>
                 </div>
                 <div class="product-card">
-                    <img src="img/products/4.png" alt="">
+                    <img src="img/products/4.png" alt="Mocha Manga">
                     <div class="product-content">
-                        <h3>Moccha
+                        <h3>Mocha
                             <span>Manga</span>
                         </h3>
                     </div>
@@ -170,14 +169,13 @@
     </main>
 
     <!-- FOOTER -->
-    <footer>
-        <p>Copyright 2025
-            <i class="fa-regular fa-copyright"></i>Projeto desenvolvido por Jhonatas Dias Rabelo para fins de estudo e portfólio — sem vínculo oficial com a Starbucks
+    <footer id="footer">
+        <p>Copyright 2026
+            <i class="fa-regular fa-copyright"></i> Projeto desenvolvido por Jhonatas Dias Rabelo para fins de estudo e portfólio — sem vínculo oficial com a Starbucks.
         </p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
-
-
-<script src="script.js "></script>
 
 </html>
